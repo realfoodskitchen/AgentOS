@@ -1,0 +1,6 @@
+# Local AgentOS work context
+agentos-workbench/profile/work-context.local.md
+
+# Local notes and scratch files
+agentos-workbench/projects/*.local.md
+*.local.md
